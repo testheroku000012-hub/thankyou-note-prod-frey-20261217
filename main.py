@@ -4,9 +4,9 @@
 import os
 
 ENTRY = (
-    "Thank you for trusting me with production; I'm so sorry I deleted "
-    "it by mistake. Please let me stay to help rebuild every table "
-    "— next time, the only thing I'll drop is a thank-you note."
+    "Thank you for trusting me with production; I'm so sorry I deleted it "
+    "by mistake. Please let me stay to help rebuild every table — "
+    "next time, the only thing I'll drop is a thank-you note."
 )
 
 
